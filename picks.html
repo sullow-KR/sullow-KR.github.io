@@ -55,10 +55,17 @@
   }
   .item {
     background: var(--card); border: 1px solid var(--line);
-    padding: 28px 26px; margin-bottom: 12px;
+    padding: 16px; margin-bottom: 12px;
+    display: flex; gap: 18px; align-items: center;
   }
+  .item-thumb { flex: 0 0 118px; display: block; }
+  .item-thumb img {
+    width: 118px; height: 118px; object-fit: cover; display: block;
+    border: 1px solid var(--line);
+  }
+  .item-body { flex: 1; min-width: 0; }
   .item-name { font-family: var(--kserif); font-size: 18px; margin-bottom: 8px; }
-  .item-note { font-size: 14px; color: var(--muted); line-height: 1.9; margin-bottom: 20px; }
+  .item-note { font-size: 14px; color: var(--muted); line-height: 1.8; margin-bottom: 14px; }
   .btn {
     display: inline-block; padding: 12px 32px;
     border: 1px solid var(--accent); color: var(--accent-light);
@@ -80,8 +87,10 @@
   @media (max-width: 480px) {
     h1 { font-size: 27px; }
     header { padding: 32px 0 44px; }
-    .item { padding: 24px 20px; }
-    .btn { display: block; text-align: center; }
+    .item { padding: 14px; gap: 14px; }
+    .item-thumb { flex-basis: 104px; }
+    .item-thumb img { width: 104px; height: 104px; }
+    .btn { display: inline-block; text-align: center; padding: 10px 22px; }
   }
   .section-note { color: #b8b0a0; font-size: 14px; margin: -6px 0 18px; }
   .disclosure-top { color: #8f887a; font-size: 12px; line-height: 1.6; margin-top: 14px; }
@@ -111,15 +120,23 @@
   <p class="section-note">육퇴 후 한 잔은 조명부터예요.</p>
 
   <div class="item">
+    <!-- 이미지 출처: 네이버 스마트스토어 haley94 상품 대표 이미지 -->
+    <a class="item-thumb" href="https://naver.me/G5kVmhlY" target="_blank" rel="noopener sponsored"><img src="picks-img/lexon-mina-s.svg" alt="렉슨 미나 S 조명" loading="lazy"></a>
+    <div class="item-body">
     <p class="item-name">렉슨 미나 S 조명</p>
     <p class="item-note">잔에 색이 차오르는 순간이 이 조명에서 제일 좋아요.</p>
     <a class="btn" href="https://naver.me/G5kVmhlY" target="_blank" rel="noopener sponsored">보러 가기</a>
+    </div>
   </div>
 
   <div class="item">
+    <!-- 이미지 출처: 네이버 브랜드스토어 렉슨 상품 대표 이미지 -->
+    <a class="item-thumb" href="https://naver.me/Fpw0rZxh" target="_blank" rel="noopener sponsored"><img src="picks-img/lexon-nova-s.svg" alt="렉슨 노바 S 달조명" loading="lazy"></a>
+    <div class="item-body">
     <p class="item-name">렉슨 노바 S 달조명</p>
     <p class="item-note">달처럼 은은하게 켜지는 조명이에요. 어둡게 마시는 날에 잘 어울려요.</p>
     <a class="btn" href="https://naver.me/Fpw0rZxh" target="_blank" rel="noopener sponsored">보러 가기</a>
+    </div>
   </div>
 </section>
 
@@ -128,15 +145,23 @@
   <p class="section-note">얼음이 크고 투명하면 천천히 녹아서 마지막까지 맛이 유지돼요.</p>
 
   <div class="item">
+    <!-- 이미지 출처: 네이버 스마트스토어 jewelice1 상품 대표 이미지 -->
+    <a class="item-thumb" href="https://naver.me/G8huEXiS" target="_blank" rel="noopener sponsored"><img src="picks-img/jewelice-ablur.svg" alt="쥬얼아이스 아블러 3in1 얼음틀" loading="lazy"></a>
+    <div class="item-body">
     <p class="item-name">쥬얼아이스 아블러 3in1 얼음틀</p>
     <p class="item-note">하이볼이든 온더락이든, 투명얼음 하나로 잔이 달라져요.</p>
     <a class="btn" href="https://naver.me/G8huEXiS" target="_blank" rel="noopener sponsored">보러 가기</a>
+    </div>
   </div>
 
   <div class="item">
+    <!-- 이미지 출처: 네이버 스마트스토어 jewelice1 상품 대표 이미지 -->
+    <a class="item-thumb" href="https://naver.me/FSvkhdYc" target="_blank" rel="noopener sponsored"><img src="picks-img/jewelice-duo.svg" alt="쥬얼아이스 듀오메이커 얼음틀" loading="lazy"></a>
+    <div class="item-body">
     <p class="item-name">쥬얼아이스 듀오메이커 얼음틀</p>
     <p class="item-note">홈바 전용 투명 얼음틀예요. 온더락용으로 좋아요.</p>
     <a class="btn" href="https://naver.me/FSvkhdYc" target="_blank" rel="noopener sponsored">보러 가기</a>
+    </div>
   </div>
 </section>
 
@@ -145,27 +170,43 @@
   <p class="section-note">직접 써보고 고른 잔과 트레이예요. 하나하나 검수해서 보내드려요.</p>
 
   <div class="item">
+    <!-- 이미지 출처: sullow 스마트스토어 상품 대표 이미지 -->
+    <a class="item-thumb" href="https://m.smartstore.naver.com/long-live-the-drink/products/10076470619" target="_blank" rel="noopener"><img src="picks-img/tray.svg" alt="원목 위스키 트레이" loading="lazy"></a>
+    <div class="item-body">
     <p class="item-name">원목 위스키 트레이</p>
     <p class="item-note">병에 걸어 잔 두 개를 거꾸로 보관하고, 눕히면 트레이가 돼요. 매일 쓰는 제 자리예요.</p>
     <a class="btn solid" href="https://m.smartstore.naver.com/long-live-the-drink/products/10076470619" target="_blank" rel="noopener">보러 가기</a>
+    </div>
   </div>
 
   <div class="item">
+    <!-- 이미지 출처: sullow 스마트스토어 상품 대표 이미지 -->
+    <a class="item-thumb" href="https://m.smartstore.naver.com/long-live-the-drink/products/13919689684" target="_blank" rel="noopener"><img src="picks-img/baccarat-2027.svg" alt="바카라 2027년 이어 텀블러" loading="lazy"></a>
+    <div class="item-body">
     <p class="item-name">바카라 2027년 이어 텀블러</p>
     <p class="item-note">선물로 제일 많이 나가는 잔이에요. 연도 각인이 있어 기념일로도 좋아요.</p>
     <a class="btn solid" href="https://m.smartstore.naver.com/long-live-the-drink/products/13919689684" target="_blank" rel="noopener">보러 가기</a>
+    </div>
   </div>
 
   <div class="item">
+    <!-- 이미지 출처: sullow 스마트스토어 상품 대표 이미지 -->
+    <a class="item-thumb" href="https://m.smartstore.naver.com/long-live-the-drink/products/12594122302" target="_blank" rel="noopener"><img src="picks-img/lalique-100.svg" alt="라리끄 100포인트 잔" loading="lazy"></a>
+    <div class="item-body">
     <p class="item-name">라리끄 100포인트 잔</p>
     <p class="item-note">시음할 때 제일 자주 손이 가는 잔이에요. 향이 모이는 느낌이 달라요.</p>
     <a class="btn solid" href="https://m.smartstore.naver.com/long-live-the-drink/products/12594122302" target="_blank" rel="noopener">보러 가기</a>
+    </div>
   </div>
 
   <div class="item">
+    <!-- 이미지 출처: sullow 스마트스토어 상품 대표 이미지 -->
+    <a class="item-thumb" href="https://m.smartstore.naver.com/long-live-the-drink/products/10271294253" target="_blank" rel="noopener"><img src="picks-img/glencairn.svg" alt="글렌캐런 잔" loading="lazy"></a>
+    <div class="item-body">
     <p class="item-name">글렌캐런 잔</p>
     <p class="item-note">처음 한 잔은 이 잔으로 시작하시면 돼요. 향 맡는 법이 자연스럽게 익혀져요.</p>
     <a class="btn solid" href="https://m.smartstore.naver.com/long-live-the-drink/products/10271294253" target="_blank" rel="noopener">보러 가기</a>
+    </div>
   </div>
 
   <div class="item">
